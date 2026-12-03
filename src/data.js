@@ -760,12 +760,12 @@ module.exports = {
       "CRONEN DC-FORGE 40"
      ],
      [
-      "Underbarrel",
-      "FSS TAC90 GRIP"
+      "Magazine",
+      "100 ROUND DRUM"
      ],
      [
-      "Magazine",
-      "40 ROUND MAG"
+      "Stock",
+      "TA HARROW STOCK"
      ]
     ],
     "url": "https://wzstats.gg/best-loadouts/axion-mw4"
@@ -3510,25 +3510,25 @@ module.exports = {
    "name": "JAK 12",
    "class": "Shotguns",
    "season": 1,
-   "unlock": "Season 1 · Wager Match Event reward (in-season)",
+   "unlock": "Season 1 Reloaded · War on Christmas Event Pass reward (free track)",
    "camos": [
     {
      "id": "special-1",
      "tier": "Special",
-     "name": "Special camo 1",
-     "challenge": "Not yet revealed — publishes when this weapon launches later in Season 1"
+     "name": "Landfall",
+     "challenge": "20 kills while jumping"
     },
     {
      "id": "special-2",
      "tier": "Special",
-     "name": "Special camo 2",
-     "challenge": "Not yet revealed — publishes when this weapon launches later in Season 1"
+     "name": "High Woods",
+     "challenge": "30 kills while not moving"
     },
     {
      "id": "special-3",
      "tier": "Special",
-     "name": "Special camo 3",
-     "challenge": "Not yet revealed — publishes when this weapon launches later in Season 1"
+     "name": "Lowtac",
+     "challenge": "40 kills while sliding"
     },
     {
      "id": "gold",
@@ -3574,25 +3574,25 @@ module.exports = {
    "name": "ZLR Talonhawk",
    "class": "Melee",
    "season": 1,
-   "unlock": "Season 1 · Event reward (in-season)",
+   "unlock": "Season 1 Reloaded · War on Christmas Event Pass reward (free track)",
    "camos": [
     {
      "id": "special-1",
      "tier": "Special",
-     "name": "Special camo 1",
-     "challenge": "Not yet revealed — publishes when this weapon launches later in Season 1"
+     "name": "Chemical Remix",
+     "challenge": "25 kills while jumping"
     },
     {
      "id": "special-2",
      "tier": "Special",
-     "name": "Special camo 2",
-     "challenge": "Not yet revealed — publishes when this weapon launches later in Season 1"
+     "name": "Peat",
+     "challenge": "25 heavy melee finisher kills"
     },
     {
      "id": "special-3",
      "tier": "Special",
-     "name": "Special camo 3",
-     "challenge": "Not yet revealed — publishes when this weapon launches later in Season 1"
+     "name": "Reef Wash",
+     "challenge": "2 kills in 5 seconds 25 times"
     },
     {
      "id": "gold",
